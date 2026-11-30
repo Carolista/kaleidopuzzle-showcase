@@ -1,5 +1,5 @@
 <div align="center" style="margin-bottom: 30px">
-    <img src="public/screenshots/kaleidopuzzle-header.png" alt="Kaleidoscope" width="100%" style="border-radius: 10px; max-width: 700px; margin-bottom: 15px" />
+    <img src="public/screenshots/kaleidopuzzle-header.png" alt="KaleidoPuzzle" width="100%" style="border-radius: 10px; max-width: 700px; margin-bottom: 15px" />
     <hr />
     <div style="margin-top: 20px; margin-bottom: 15px;">
         <img src="https://img.shields.io/badge/React-61DBFB?style=for-the-badge&logo=react&logoColor=333333" alt="React" />
@@ -20,7 +20,7 @@
         <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=333333" alt="Prettier" />
     </div>
     <hr />
-    <p style="font-size: 1.1rem; margin-top: 15px;">A geometric puzzle game and digital KaleidoPuzzle design tool for relaxing brain breaks.</p>
+    <p style="font-size: 1.1rem; margin-top: 15px;">A geometric puzzle game and digital kaleidoscope design tool for relaxing brain breaks.</p>
     <hr />
     <div>
         <a href="#about">About</a> •
@@ -37,9 +37,9 @@
 
 > [!TIP]
 >
-> Kaleidoscope's codebase is located in a private repository. This README is the public-facing showcase of the application's features with notes on design and architecture. Use the links above to jump to the sections that interest you the most!
+> KaleidoPuzzle's codebase is located in a private repository. This README is the public-facing showcase of the application's features with notes on design and architecture. Use the links above to jump to the sections that interest you the most!
 
-# Try Kaleidoscope!
+# Try KaleidoPuzzle!
 
 Play on any device in the [web app](https://kaleidopuzzle.com). **(Mobile app in the works!)**
 
@@ -49,24 +49,23 @@ Play on any device in the [web app](https://kaleidopuzzle.com). **(Mobile app in
 
 ### How to Participate
 
-Go to the [KaleidoPuzzle app](https://kaleidopuzzle.com) and click the link to Create an Account. You will be able to request a beta testing invitation. After review, we will email you with the link. After confirmation, it will take you to the beta tester dashboard.
+Go to the [KaleidoPuzzle app](https://kaleidopuzzle.com) and click the link to Create an Account. You will be able to request a beta testing invitation. After review, we will email you with the link. After confirmation, it will take you to the beta tester dashboard. 
 
 Participation will allow you to play through all 24 core puzzle sets, unlocking 24 new palettes and 5 additional shapes, ahead of the public launch.
 
 Responsibilities include:
-
 - Bug reporting (if any are found)
 - Making suggestions
 - A short survey (really!) at the end
 
 We will automatically collect basic metadata like the device, operating system, and browser you are using so you don't have to!
-
+ 
 > [!NOTE]
 > **BONUS INCENTIVE!**
 >
-> Anyone who fully participates in beta testing by completing all 24 puzzle sets, making suggestions, reporting bugs (if any), and filling out the final survey before the end of the beta period will receive FREE palettes and puzzle packs from the store (coming soon) FOR LIFE on your user account.
+>Anyone who fully participates in beta testing by completing all 24 puzzle sets, making suggestions, reporting bugs (if any), and filling out the final survey before the end of the beta period will receive FREE palettes and puzzle packs from the store (coming soon) FOR LIFE on your user account. 
 >
-> That's how grateful we are to have your input!
+>That's how grateful we are to have your input!
 
 ## About
 
@@ -76,7 +75,7 @@ KaleidoPuzzle is a puzzle game built on a simple idea: paint one tile and its sy
 - **Zen Mode:** A free-form coloring tool for relaxing. Paint, randomize, and save or share your designs as images.
 - **Admin portal:** A private back office for authoring puzzles and palettes, organizing them into sets, scheduling releases, and running beta testing.
 
-Under the hood, this project doubles as a personal developer time capsule for creator Carrie Jones. It began years ago as a scrappy vanilla JavaScript experiment born from a single question: _Could I actually build a KaleidoPuzzle in the browser?_ That 4-file legacy has since been rebuilt from scratch as a typed, tested, full-stack product with both Puzzle Mode and Zen Mode, user accounts, a database, and a live deployment maintained in production. Carrie designed and built all of it (with some heavy lifting here and there from AI, of course).
+Under the hood, this project doubles as a personal developer time capsule for creator Carrie Jones. It began years ago as a scrappy vanilla JavaScript experiment born from a single question: _Could I actually build a kaleidoscope in the browser?_ That 4-file legacy has since been rebuilt from scratch as a typed, tested, full-stack product with both Puzzle Mode and Zen Mode, user accounts, a database, and a live deployment maintained in production. Carrie designed and built all of it (with some heavy lifting here and there from AI, of course).
 
 ## Features
 

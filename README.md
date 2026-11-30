@@ -1,5 +1,5 @@
 <div align="center" style="margin-bottom: 30px">
-    <img src="public/screenshots/kaleidoscope-header.png" alt="Kaleidoscope" width="100%" style="border-radius: 10px; max-width: 700px; margin-bottom: 15px" />
+    <img src="public/screenshots/kaleidopuzzle-header.png" alt="Kaleidoscope" width="100%" style="border-radius: 10px; max-width: 700px; margin-bottom: 15px" />
     <hr />
     <div style="margin-top: 20px; margin-bottom: 15px;">
         <img src="https://img.shields.io/badge/React-61DBFB?style=for-the-badge&logo=react&logoColor=333333" alt="React" />
@@ -20,7 +20,7 @@
         <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=333333" alt="Prettier" />
     </div>
     <hr />
-    <p style="font-size: 1.1rem; margin-top: 15px;">A geometric puzzle game and digital kaleidoscope design tool for relaxing brain breaks.</p>
+    <p style="font-size: 1.1rem; margin-top: 15px;">A geometric puzzle game and digital KaleidoPuzzle design tool for relaxing brain breaks.</p>
     <hr />
     <div>
         <a href="#about">About</a> •
@@ -41,15 +41,15 @@
 
 # Try Kaleidoscope!
 
-Play on any device in the [web app](https://kaleidoscopepuzzle.com). **(Mobile app in the works!)**
+Play on any device in the [web app](https://kaleidopuzzle.com). **(Mobile app in the works!)**
 
-<a href="https://kaleidoscopepuzzle.com" target="_blank"><img src="public/screenshots/home-page.png" alt="Kaleidoscope home page" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" /></a>
+<a href="https://kaleidopuzzle.com" target="_blank"><img src="public/screenshots/home-page.png" alt="KaleidoPuzzle home page" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" /></a>
 
-## Kaleidoscope is in Beta Testing!
+## KaleidoPuzzle is in Beta Testing!
 
 ### How to Participate
 
-Go to the [Kaleidoscope Puzzle app](https://kaleidoscopepuzzle.com) and click the link to Create an Account. You will be able to request a beta testing invitation. After review, we will email you with the link. After confirmation, it will take you to the beta tester dashboard.
+Go to the [KaleidoPuzzle app](https://kaleidopuzzle.com) and click the link to Create an Account. You will be able to request a beta testing invitation. After review, we will email you with the link. After confirmation, it will take you to the beta tester dashboard.
 
 Participation will allow you to play through all 24 core puzzle sets, unlocking 24 new palettes and 5 additional shapes, ahead of the public launch.
 
@@ -70,13 +70,13 @@ We will automatically collect basic metadata like the device, operating system, 
 
 ## About
 
-Kaleidoscope is a puzzle game built on a simple idea: paint one tile and its symmetrical twins light up around the grid like a kaleidoscope.
+KaleidoPuzzle is a puzzle game built on a simple idea: paint one tile and its symmetrical twins light up around the grid like a kaleidoscope.
 
 - **Puzzle Mode:** Rebuild a target design by placing colored pieces into a symmetrical board. Sets of puzzles unlock more shapes, bonus sets, and palettes as you play.
 - **Zen Mode:** A free-form coloring tool for relaxing. Paint, randomize, and save or share your designs as images.
 - **Admin portal:** A private back office for authoring puzzles and palettes, organizing them into sets, scheduling releases, and running beta testing.
 
-Under the hood, this project doubles as a personal developer time capsule for creator Carrie Jones. It began years ago as a scrappy vanilla JavaScript experiment born from a single question: _Could I actually build a kaleidoscope in the browser?_ That 4-file legacy has since been rebuilt from scratch as a typed, tested, full-stack product with both Puzzle Mode and Zen Mode, user accounts, a database, and a live deployment maintained in production. Carrie designed and built all of it (with some heavy lifting here and there from AI, of course).
+Under the hood, this project doubles as a personal developer time capsule for creator Carrie Jones. It began years ago as a scrappy vanilla JavaScript experiment born from a single question: _Could I actually build a KaleidoPuzzle in the browser?_ That 4-file legacy has since been rebuilt from scratch as a typed, tested, full-stack product with both Puzzle Mode and Zen Mode, user accounts, a database, and a live deployment maintained in production. Carrie designed and built all of it (with some heavy lifting here and there from AI, of course).
 
 ## Features
 
@@ -111,31 +111,31 @@ Under the hood, this project doubles as a personal developer time capsule for cr
 
 <details>
     <summary>Tutorials</summary>
-    <img src="public/screenshots/puzzle-tutorial-basic.png" alt="Kaleidoscope puzzle tutorial - basic" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
-    <img src="public/screenshots/puzzle-tutorial-rotation.png" alt="Kaleidoscope puzzle tutorial - rotation" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 458px" />
+    <img src="public/screenshots/puzzle-tutorial-basic.png" alt="KaleidoPuzzle tutorial - basic" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-tutorial-rotation.png" alt="KaleidoPuzzle tutorial - rotation" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 458px" />
 </details>
 <details>
     <summary>Puzzle Sets</summary>
-    <img src="public/screenshots/puzzle-sets.png" alt="Kaleidoscope puzzle sets - unlocked" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
-    <img src="public/screenshots/puzzle-sets-unlocked-locked.png" alt="Kaleidoscope puzzle sets - locked" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-sets.png" alt="KaleidoPuzzle sets - unlocked" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-sets-unlocked-locked.png" alt="KaleidoPuzzle sets - locked" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
     <p>Unlockable Puzzle Sets</p>
-    <img src="public/screenshots/puzzle-set-triangle.png" alt="Kaleidoscope example puzzle set" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-set-triangle.png" alt="KaleidoPuzzle example puzzle set" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
     <p>Puzzle Set in Progress</p>
 </details>
 <details>
     <summary>Puzzles in Progress</summary>
-    <img src="public/screenshots/puzzle-mobile.png" alt="Kaleidoscope example puzzle in progress - large hexagon" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" />
-    <img src="public/screenshots/puzzle-desktop.png" alt="Kaleidoscope example puzzle in progress - large diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" />
+    <img src="public/screenshots/puzzle-mobile.png" alt="KaleidoPuzzle example puzzle in progress - large hexagon" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" />
+    <img src="public/screenshots/puzzle-desktop.png" alt="KaleidoPuzzle example puzzle in progress - large diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 600px" />
 </details>
 <details>
     <summary>Solved Puzzles</summary>
-    <img src="public/screenshots/puzzle-fantastic-light-mode.png" alt="Kaleidoscope example puzzle - triangle" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
-    <img src="public/screenshots/puzzle-amazing.png" alt="Kaleidoscope example puzzle - diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-fantastic-light-mode.png" alt="KaleidoPuzzle example puzzle - triangle" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/puzzle-amazing.png" alt="KaleidoPuzzle example puzzle - diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
 </details>
 <details>
     <summary>Rewards</summary>
-    <img src="public/screenshots/reward-unlock-laurel.png" alt="Kaleidoscope example rewards - palette and puzzle set" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 400px" />
-    <img src="public/screenshots/reward-unlock-hexagram.png" alt="Kaleidoscope example rewards - shape and puzzle sets" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 400px" />
+    <img src="public/screenshots/reward-unlock-laurel.png" alt="KaleidoPuzzle example rewards - palette and puzzle set" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 400px" />
+    <img src="public/screenshots/reward-unlock-hexagram.png" alt="KaleidoPuzzle example rewards - shape and puzzle sets" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 400px" />
 </details>
 
 ### Zen Mode
@@ -144,29 +144,29 @@ Under the hood, this project doubles as a personal developer time capsule for cr
 
 <details>
     <summary>Tutorial</summary>
-    <img src="public/screenshots/zen-tutorial.png" alt="Kaleidoscope zen tutorial" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
+    <img src="public/screenshots/zen-tutorial.png" alt="KaleidoPuzzle zen tutorial" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 500px" />
 </details>
 <details>
     <summary>Creating Kaleidoscopes</summary>
-    <img src="public/screenshots/zen-create-diamond-star-unfinished.png" alt="Kaleidoscope zen design - unfinished diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
-    <img src="public/screenshots/zen-create-diamond-star-finished.png" alt="Kaleidoscope zen design - finished diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
-    <img src="public/screenshots/zen-create-pinwheel-unfinished.png" alt="Kaleidoscope zen design - unfinished pinwheel" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
-    <img src="public/screenshots/zen-create-pinwheel-finished.png" alt="Kaleidoscope zen design - finished pinwheel" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
-    <img src="public/screenshots/zen-create-circles-unfinished.png" alt="Kaleidoscope zen design - unfinished circle rings" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
-    <img src="public/screenshots/zen-create-circles-finished.png" alt="Kaleidoscope zen design - finished circle rings" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-diamond-star-unfinished.png" alt="KaleidoPuzzle zen design - unfinished diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-diamond-star-finished.png" alt="KaleidoPuzzle zen design - finished diamond star" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-pinwheel-unfinished.png" alt="KaleidoPuzzle zen design - unfinished pinwheel" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-pinwheel-finished.png" alt="KaleidoPuzzle zen design - finished pinwheel" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-circles-unfinished.png" alt="KaleidoPuzzle zen design - unfinished circle rings" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
+    <img src="public/screenshots/zen-create-circles-finished.png" alt="KaleidoPuzzle zen design - finished circle rings" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 450px" />
 </details>
 <details>
     <summary>Palettes</summary>
-    <img src="public/screenshots/new-palette.png" alt="Kaleidoscope Zen palette picker" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 250px" />
+    <img src="public/screenshots/new-palette.png" alt="KaleidoPuzzle Zen palette picker" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 250px" />
 </details>
 <details>
     <summary>Shapes</summary>
-    <img src="public/screenshots/shape-picker-12.png" alt="Kaleidoscope Zen shape picker" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
+    <img src="public/screenshots/shape-picker-12.png" alt="KaleidoPuzzle Zen shape picker" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
 </details>
 <details>
     <summary>Share & Download Designs</summary>
-    <img src="public/screenshots/save-image-grid.png" alt="Kaleidoscope Zen save image with grid" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
-    <img src="public/screenshots/save-image-no-grid.png" alt="Kaleidoscope Zen save image without grid" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
+    <img src="public/screenshots/save-image-grid.png" alt="KaleidoPuzzle Zen save image with grid" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
+    <img src="public/screenshots/save-image-no-grid.png" alt="KaleidoPuzzle Zen save image without grid" style="border: 1px solid #888; border-radius: 8px; margin-right: 10px; max-height: 350px" />
 </details>
 
 ## Architecture
